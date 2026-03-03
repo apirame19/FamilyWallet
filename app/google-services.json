@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "1087962750406",
-    "project_id": "familyapp-2ee80",
-    "storage_bucket": "familyapp-2ee80.firebasestorage.app"
+    "project_number": "260235618086",
+    "project_id": "familywallet-baa4a",
+    "storage_bucket": "familywallet-baa4a.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:1087962750406:android:c7d238c4aaa5b940d0a6c7",
+        "mobilesdk_app_id": "1:260235618086:android:9d9db19d910227f36003e7",
         "android_client_info": {
           "package_name": "com.example.family_wallet"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCQjm91fLixCN4PHD5NgYb4JQvkzH_B4yk"
+          "current_key": "AIzaSyBLmUNXrg64-boEh1jscwI5z6FBNsOyqkw"
         }
       ],
       "services": {
